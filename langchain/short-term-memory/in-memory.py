@@ -1,14 +1,9 @@
-import sys
-import os
-
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
-
 from langgraph.checkpoint.memory import InMemorySaver
 from langchain.agents import create_agent
 from langchain_core.runnables import RunnableConfig
 from functools import lru_cache
 
-from llm import prepareLLM
+from ..llm import prepareLLM
 
 
 @lru_cache

@@ -1,8 +1,3 @@
-import sys
-import os
-
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
-
 from langchain.messages import RemoveMessage
 from langgraph.graph.message import REMOVE_ALL_MESSAGES
 from langgraph.checkpoint.memory import InMemorySaver
@@ -14,7 +9,7 @@ from typing import Any
 import pprint
 from functools import lru_cache
 
-from llm import prepareLLM
+from ..llm import prepareLLM
 
 pp = pprint.PrettyPrinter(indent=4)
 
